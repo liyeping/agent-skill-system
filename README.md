@@ -165,7 +165,7 @@ registry.attach_llm_matcher(LLMMatcher(llm_call=my_llm))
 | [Anthropic Skills](https://github.com/anthropics/skills) | 极简开放标准 | 140k |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 自我进化的 Skill 引擎 | 166k |
 
-详见随附的博客文章：[《从零构建 Agent Skill 系统》](blog-从零构建Agent-Skill系统.md)
+详见随附的博客文章：[《从零构建 Agent Skill 系统》](https://geekshell.cn/2026/05/25/%e4%bb%8e%e9%9b%b6%e6%9e%84%e5%bb%ba-agent-skill-%e7%b3%bb%e7%bb%9f%ef%bc%9a%e8%ae%be%e8%ae%a1%e5%93%b2%e5%ad%a6%e4%b8%8e%e5%ae%9e%e6%88%98%e5%85%a8%e8%a7%a3/)
 
 ## License
 
